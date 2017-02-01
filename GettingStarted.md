@@ -1,21 +1,20 @@
-# Getting Started
-## Prerequisites
+# Prerequisites
 
   * Windows 7/8/10 (64-bit)
   * or Mac OS/X
   * or any Linux distribution
   * about 20 GB free disk space
 
-#### Linux users
+## Linux users
 You should be able to run the workshop with 'native' Docker. See the [official Docker site](https://docs.docker.com/engine/installation/linux/) for installation instructions.
 You can go directly to step 3 of Getting Started.
 
-#### 32bit versions of Windows
+## 32bit versions of Windows
 You can try a manual install of the components making up the Docker Toolbox: Oracle VirtualBox, Boot2Docker, Docker Machine, etc. This is not tested, and you probably will be busy for an hour to get it running. Maybe better do some [Pair Programming](https://en.wikipedia.org/wiki/Pair_programming) with a neighbour.
 
-## Getting Started
+# Setup
 
-### 1. Install the Docker Toolbox
+## 1. Install the Docker Toolbox
 
   * Visit [https://www.docker.com/docker-toolbox](https://www.docker.com/docker-toolbox)
   * Download and run the installer for your operating system
@@ -24,7 +23,7 @@ You can try a manual install of the components making up the Docker Toolbox: Ora
 	  * Kitematic
 	  * Git (if you already have a working Git client)
 
-#### Windows machines with restricted free space on the C drive
+### Windows machines with restricted free space on the C drive
 We'll arrange that most of the Docker storage lands on a different drive where you *do* have enough free space. Skip this section if you have plenty (about 20 GB) free space on your C drive.
 
   * Using Windows explorer, create a folder on a disk with more than 20GB free space (e.g. `D:\docker-machines`)
@@ -36,7 +35,7 @@ We'll arrange that most of the Docker storage lands on a different drive where y
 mklink /D c:\Users\<username>\.docker\machine d:\docker-machines\machine
 ```
 
-### 2. Run the Docker QuickStart terminal
+## 2. Run the Docker QuickStart terminal
 
 ![docker quickstart icon](http://www.bertkoor.nl/docker_quickstart.png) You'll find this icon on your desktop to start the Docker QuickStart Terminal
 
@@ -55,7 +54,7 @@ docker-machine create fordintysa-ci --driver virtualbox --virtualbox-cpu-count "
 docker-machine ssh fordintysa-ci
 ```
 
-### 3. Clone the Git repository
+## 3. Clone the Git repository
 
  * Clone this repository and checkout branch `infra` with the following command:
 ```
@@ -73,7 +72,7 @@ sudo mv fordintysa-ci /mnt/sda1/
 cd /mnt/sda1/fordintysa-ci
 ```
 
-### 4. Start the magic script
+## 4. Start the magic script
 
 
  * Now you can execute the magic script:
