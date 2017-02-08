@@ -60,7 +60,6 @@ docker-machine ssh fordintysa-ci
 ```
 git clone https://github.com/ordina-jtech/fordintysa-ci.git -b infra
 ```
-(TODO: change to GitHub repo)
 
  * Within the virual machine the storage of the user's home directory is volatile. So when the virtual machine reboots, everything stored there is lost. So it's better to move the repo to a persistent location:
 ```
