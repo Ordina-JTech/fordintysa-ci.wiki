@@ -7,7 +7,7 @@
 
 ## Linux & brave Mac users
 If you have 'native' Docker already up & running, you should be able to run the workshop.
-You can go directly to step 3 of Getting Started, but first figure out what the IP address is of your computer.
+You can go directly to step 3 (Clone the Repository), but first figure out what the IP address is of your computer.
 Our 'magic' script will do that as well, but not all types of configuration have been checked.
 
 When in doubt whether you're brave (or you don't want to install Docker) better go the safe way and run it in the Docker Toolbox instead of native.
