@@ -5,12 +5,17 @@
   * or any Linux distribution
   * about 20 GB free disk space
 
-## Linux users
-You should be able to run the workshop with 'native' Docker. See the [official Docker site](https://docs.docker.com/engine/installation/linux/) for installation instructions.
-You can go directly to step 3 of Getting Started.
+## Linux & brave Mac users
+If you have 'native' Docker already up & running, you should be able to run the workshop.
+You can go directly to step 3 of Getting Started, but first figure out what the IP address is of your computer.
+Our 'magic' script will do that as well, but not all types of configuration have been checked.
+
+When in doubt whether you're brave (or you don't want to install Docker) better go the safe way and run it in the Docker Toolbox instead of native.
 
 ## 32bit versions of Windows
-You can try a manual install of the components making up the Docker Toolbox: Oracle VirtualBox, Boot2Docker, Docker Machine, etc. This is not tested, and you probably will be busy for an hour to get it running. Maybe better do some [Pair Programming](https://en.wikipedia.org/wiki/Pair_programming) with a neighbour.
+Sorry, better do some [Pair Programming](https://en.wikipedia.org/wiki/Pair_programming) with your 64bit neighbour.
+
+You can try a manual install of the components making up the Docker Toolbox: Oracle VirtualBox, Boot2Docker, Docker Machine, etc. This is not tested, and you probably will be busy for an hour to get it running. 
 
 # Setup
 
