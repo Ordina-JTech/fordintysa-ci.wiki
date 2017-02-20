@@ -23,6 +23,12 @@ docker-machine ssh fordintysa-ci
 cd /mnt/sda1/fordintysa-ci/
     ```
 
+  * Reinstall docker-compose with an included script:
+
+    ```
+sudo ./installDockerCompose
+    ```
+
   * Start the docker compose servers
 
     ```
