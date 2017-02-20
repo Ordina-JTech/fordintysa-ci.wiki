@@ -15,7 +15,7 @@ exit
   * Back in the machine you can stop the Boot2Docker environment:
 
     ```
-docker-machine stop default
+docker-machine stop fordintysa-ci
     ```
 
   * And finally get out of the Quickstart Terminal:
