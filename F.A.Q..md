@@ -8,3 +8,12 @@
 
 > `sesame.yml` is by the script symlinked to `docker-compose.yml`, so this is the configuration for docker-compose. Early on in development of the project we needed to do some templating in there to put in the IP address. Later refinements made that step obsolete, but we did keep the `open sesame` sequence as a joke.
 
+### What stack does the build server run on?
+
+> There are a couple of layers:
+>  1. The buildserver homepage with the assignment slides is written in MarkDown
+>  1. MarkDown is rendered to a slide show with `reveal.js` and we put a button bar into the `index.html`.
+>  1. There's an `nginx` Docker container that does the server side handling of the homepage and reverse-proxying the other containers.
+>  1. `nginx` and the other containers are run by `docker-compose`
+>  1. `docker-compose` and docker run on a Boot2Docker kernal in a virtual machine.
+>  1. The Boot2Docker virtual machine is provisioned by `docker-machine`
